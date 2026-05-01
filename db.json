@@ -1,0 +1,109 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Test User",
+      "email": "test@example.com",
+      "password": "password123"
+    },
+    {
+      "name": "yash",
+      "email": "yashvadher2007@gmail.com",
+      "password": "Yash@2007",
+      "id": "PZ6YLE5"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "1",
+      "userId": "1",
+      "text": "Salary",
+      "amount": 5000,
+      "type": "income",
+      "category": "Salary",
+      "date": "2026-04-01T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "userId": "1",
+      "text": "Groceries",
+      "amount": 150,
+      "type": "expense",
+      "category": "Food",
+      "date": "2026-04-05T14:30:00.000Z"
+    },
+    {
+      "id": "3",
+      "userId": "1",
+      "text": "Internet Bill",
+      "amount": 60,
+      "type": "expense",
+      "category": "Utilities",
+      "date": "2026-04-10T09:15:00.000Z"
+    },
+    {
+      "text": "Lunch",
+      "amount": 20,
+      "type": "expense",
+      "category": "Food",
+      "userId": "1",
+      "date": "2026-04-30T14:05:52.046Z",
+      "id": "nrPEg5cipP0"
+    },
+    {
+      "text": "Lunch",
+      "amount": 20,
+      "type": "expense",
+      "category": "Food",
+      "userId": "1",
+      "date": "2026-04-30T14:06:59.206Z",
+      "id": "FkryRCh0oCA"
+    },
+    {
+      "text": "Lunch",
+      "amount": 20,
+      "type": "expense",
+      "category": "Food",
+      "userId": "1",
+      "date": "2026-04-30T14:07:35.089Z",
+      "id": "K6N56wfZZd0"
+    },
+    {
+      "text": "Lunch",
+      "amount": 20,
+      "type": "expense",
+      "category": "Food",
+      "userId": "1",
+      "date": "2026-04-30T14:08:31.554Z",
+      "id": "LosOWeDw518"
+    },
+    {
+      "text": "Lunch",
+      "amount": 20,
+      "type": "expense",
+      "category": "Food",
+      "userId": "1",
+      "date": "2026-04-30T14:09:14.222Z",
+      "id": "xtQrFE7N2kU"
+    },
+    {
+      "text": "Food",
+      "amount": 780,
+      "type": "expense",
+      "category": "Food",
+      "userId": "PZ6YLE5",
+      "date": "2026-05-01T16:43:51.460Z",
+      "id": "-FUskk3"
+    },
+    {
+      "text": "Salary",
+      "amount": 10000,
+      "type": "income",
+      "category": "Salary",
+      "userId": "PZ6YLE5",
+      "date": "2026-05-01T16:44:13.753Z",
+      "id": "7jxQ4fB"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
